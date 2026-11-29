@@ -1,0 +1,48 @@
+{%- comment -%}
+  Site-wide "under construction" notice. Temporary.
+  To remove it: delete this file and the single include line in _layouts/default.liquid.
+{%- endcomment -%}
+<style>
+  .construction-banner {
+    display: flex;
+    gap: 0.85rem;
+    align-items: flex-start;
+    margin: 0 0 2rem 0;
+    padding: 0.9rem 1.1rem;
+    border: 1px solid var(--global-divider-color);
+    border-left: 4px solid var(--global-theme-color);
+    border-radius: 10px;
+    background-color: var(--global-card-bg-color);
+    font-size: 0.95rem;
+    line-height: 1.55;
+  }
+  .construction-banner .cb-icon {
+    flex: 0 0 auto;
+    font-size: 1.15rem;
+    line-height: 1.35;
+  }
+  .construction-banner strong {
+    color: var(--global-theme-color);
+  }
+  .construction-banner .cb-ko {
+    display: block;
+    margin-top: 0.2rem;
+    color: var(--global-text-color-light);
+    font-size: 0.9rem;
+  }
+  @media (max-width: 576px) {
+    .construction-banner {
+      margin-bottom: 1.5rem;
+      padding: 0.8rem 0.9rem;
+      font-size: 0.9rem;
+    }
+  }
+</style>
+<aside class="construction-banner">
+  <span class="cb-icon" aria-hidden="true">🚧</span>
+  <span class="cb-text">
+    <strong>This site is under construction.</strong>
+    Several sections are still being written, and unfinished posts are hidden until they are done.
+    <span class="cb-ko">공사 중입니다. 아직 정리하고 있는 부분이 있어요.</span>
+  </span>
+</aside>
