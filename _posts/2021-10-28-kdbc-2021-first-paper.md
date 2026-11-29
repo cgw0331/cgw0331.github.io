@@ -5,6 +5,7 @@ date: 2021-10-28 12:00:00+0900
 description: 학부연구생으로 쓴 첫 학회 논문. VAE에 결합 친화력 예측기를 붙여 BCL-2에 결합하는 화합물을 생성했습니다.
 tags: bs
 categories: lab
+published: false # 🚧 draft: not built, not on the live site
 ---
 
 🚧 초안입니다. 정리 중이에요.

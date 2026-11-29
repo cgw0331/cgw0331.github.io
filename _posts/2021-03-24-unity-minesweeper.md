@@ -5,6 +5,7 @@ date: 2021-03-24 12:00:00+0900
 description: 2학년 때 유니티로 만들어본 지뢰찾기.
 tags: bs
 categories: game
+published: false # 🚧 draft: not built, not on the live site
 ---
 
 🚧 초안입니다. 정리 중이에요.

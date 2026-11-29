@@ -5,6 +5,7 @@ date: 2020-07-10 12:00:00+0900
 description: 2학년 1학기 웹프로그래밍 챕터별 과제와 시계 만들기.
 tags: bs
 categories: dev
+published: false # 🚧 draft: not built, not on the live site
 ---
 
 🚧 초안입니다. 정리 중이에요.

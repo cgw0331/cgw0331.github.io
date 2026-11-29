@@ -5,6 +5,7 @@ date: 2024-12-11 12:00:00+0900
 description: 마스크 기반 다중 목적 최적화와 VAE 기반의 신약 디자인.
 tags: ms
 categories: research
+published: false # 🚧 draft: not built, not on the live site
 ---
 
 🚧 초안입니다. 정리 중이에요.

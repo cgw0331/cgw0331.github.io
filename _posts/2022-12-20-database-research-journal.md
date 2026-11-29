@@ -5,6 +5,7 @@ date: 2022-12-20 12:00:00+0900
 description: 4학년 때 1저자로 낸 저널 논문. 리뷰 답변과 수정 과정 기록.
 tags: bs
 categories: lab
+published: false # 🚧 draft: not built, not on the live site
 ---
 
 🚧 초안입니다. 정리 중이에요.

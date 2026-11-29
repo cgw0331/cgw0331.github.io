@@ -5,6 +5,7 @@ date: 2019-11-30 12:00:00+0900
 description: 1학년 2학기 자바 과제로 만든 TCP 에코 서버와 Swing 클라이언트.
 tags: bs
 categories: dev
+published: false # 🚧 draft: not built, not on the live site
 ---
 
 🚧 초안입니다. 정리 중이에요.

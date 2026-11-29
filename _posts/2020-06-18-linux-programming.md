@@ -5,6 +5,7 @@ date: 2020-06-18 12:00:00+0900
 description: 2학년 1학기 리눅스프로그래밍 주차별 실습 내용.
 tags: bs
 categories: dev
+published: false # 🚧 draft: not built, not on the live site
 ---
 
 🚧 초안입니다. 정리 중이에요.
