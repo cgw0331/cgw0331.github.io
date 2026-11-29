@@ -9,7 +9,18 @@
   .home-hero .h-eyebrow { display: inline-block; font-size: 0.82rem; font-weight: 600; color: var(--h-accent); border: 1px solid var(--h-accent); border-radius: 999px; padding: 0.22rem 0.8rem; margin-bottom: 1.1rem; }
   .home-hero h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 0.9rem; text-wrap: balance; }
   .home-hero h1 span { font-weight: 300; }
-  .home-hero p.h-lead { font-size: 1.12rem; line-height: 1.7; max-width: 40rem; margin: 0 0 1.6rem; }
+  .home-hero p.h-highlight { font-size: 1.22rem; line-height: 1.6; font-weight: 600; max-width: 44rem; margin: 0 0 1rem; text-wrap: pretty; }
+  .home-hero p.h-lead { font-size: 1.02rem; line-height: 1.75; max-width: 44rem; margin: 0 0 1.6rem; color: var(--h-muted); }
+  .h-pubs { list-style: none; margin: 0; padding: 0; }
+  .h-pubs li { display: grid; grid-template-columns: 7.5rem minmax(0,1fr); gap: 1rem; padding: 0.9rem 0; border-top: 1px solid var(--h-line); }
+  .h-pubs li:last-child { border-bottom: 1px solid var(--h-line); }
+  .h-pubs .venue { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--h-accent); padding-top: 0.15rem; }
+  .h-pubs .t { font-weight: 600; line-height: 1.45; display: block; }
+  .h-pubs .m { font-size: 0.9rem; color: var(--h-muted); margin-top: 0.2rem; display: block; }
+  .h-awards { list-style: none; margin: 0; padding: 0; }
+  .h-awards li { display: flex; gap: 1rem; align-items: baseline; padding: 0.6rem 0; border-bottom: 1px solid var(--h-line); font-size: 0.97rem; }
+  .h-awards time { flex: none; width: 6rem; font-size: 0.85rem; color: var(--h-muted); font-variant-numeric: tabular-nums; }
+  @media (max-width: 576px) { .h-pubs li { grid-template-columns: 1fr; gap: 0.25rem; } .h-awards li { flex-direction: column; gap: 0.1rem; } }
   .h-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
   .h-btn { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.55rem 1.05rem; border-radius: 10px; border: 1px solid var(--h-line); font-size: 0.95rem; font-weight: 600; color: var(--global-text-color) !important; text-decoration: none !important; background: var(--global-bg-color); transition: transform 0.15s ease, border-color 0.15s ease; }
   .h-btn:hover { transform: translateY(-2px); border-color: var(--h-accent); }

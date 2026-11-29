@@ -1,10 +1,35 @@
 ---
 ---
 
+@article{choi2026mmovae,
+  bibtex_show = {true},
+  selected    = {true},
+  title       = {MMO-VAE: Mask-guided Multi-objective Optimization for De Novo Drug Design},
+  author      = {Choi, Geonwoo and Heo, Riwon and Lee, Dongyeop and Kim, Byung-ju and Park, Chihyun},
+  journal     = {BMC Bioinformatics},
+  year        = {2026},
+  abbr        = {Under review},
+  code        = {https://github.com/cgw0331/MMO-VAE},
+  note        = {First author. Second revision submitted; awaiting the editor's decision (one reviewer recommended acceptance). A mask pooling layer over a SELFIES-based VAE latent space captures how properties relate to each other, so several objectives can be optimized at once: BCL-2 family, GSK3-beta, JNK3, QED and SA.}
+}
+
+@inproceedings{choi2027abflowment,
+  bibtex_show = {true},
+  selected    = {true},
+  title       = {AbFlowment: Binding-Energy-Aligned Flow Matching for Antigen-Specific CDR-H3 Design},
+  author      = {Choi, Geonwoo and Heo, Riwon and Kim, Byung-ju and Park, Chihyun},
+  booktitle   = {42nd ACM Symposium on Applied Computing (ACM SAC)},
+  address     = {Gwangju, Korea},
+  year        = {2027},
+  abbr        = {ACM SAC},
+  note        = {First author. Accepted as a poster. Stage 1 generates sequence, C-alpha coordinates and residue orientation together with antigen-antibody context as the condition, using antibody-informed source initialization. Stage 2 aligns the flow to a Rosetta delta-G reward with InfoNCA.}
+}
+
 @article{choi2022thompson,
   bibtex_show = {true},
+  selected    = {true},
   title       = {A deep generative model for de novo drug design based on Thompson sampling},
-  author      = {Choi, Geon-Woo and Jang, Hyosoon and Seo, Sangmin and Choi, Jonghwan and Kim, Byung-ju and Park, Sanghyun and Choi, Sang-min and Park, Chihyun},
+  author      = {Choi, Geonwoo and Jang, Hyosoon and Seo, Sangmin and Choi, Jonghwan and Kim, Byung-ju and Park, Sanghyun and Choi, Sang-min and Park, Chihyun},
   journal     = {DATABASE RESEARCH},
   volume      = {38},
   number      = {3},
@@ -13,25 +38,59 @@
   month       = {12},
   publisher   = {Database Society, The Korean Institute of Information Scientists and Engineers},
   abbr        = {DB Research},
-  note        = {Korean title: 톰슨 샘플링 기반의 신약 후보 물질 디자인을 위한 심층 생성 모델. ISSN 1598-9798.}
+  note        = {First author, KCI-indexed. Korean title: 톰슨 샘플링 기반의 신약 후보 물질 디자인을 위한 심층 생성 모델. Combines a VAE with Thompson sampling, optimizing the posterior through self-generated data augmentation, for multi-objective molecule generation against BCL-2 family targets.}
 }
 
-@inproceedings{choi2021binding,
+@inproceedings{choi2026kdatascience,
+  bibtex_show = {true},
+  title       = {AbFlowment: Binding-Energy-Aligned Flow Matching for Antigen-Specific Antibody Design},
+  author      = {Choi, Geonwoo},
+  booktitle   = {2026 K-DATA SCIENCE Conference},
+  year        = {2026},
+  month       = {09},
+  abbr        = {K-DS},
+  note        = {Future Research Award (미래연구상).}
+}
+
+@inproceedings{choi2025kdatascience,
+  bibtex_show = {true},
+  title       = {MMO-VAE: Mask-guided Multi-objective Optimization for De Novo Drug Design},
+  author      = {Choi, Geonwoo},
+  booktitle   = {2025 K-DATA SCIENCE Conference},
+  year        = {2025},
+  month       = {09},
+  abbr        = {K-DS},
+  note        = {Creative Research Award (창의연구상).}
+}
+
+@inproceedings{choi2022ksc,
+  bibtex_show = {true},
+  title       = {A deep learning method for drug candidate design based on Thompson sampling},
+  author      = {Choi, Geonwoo and Park, Chihyun},
+  booktitle   = {Korea Software Congress (KSC)},
+  address     = {Jeju, Korea},
+  year        = {2022},
+  abbr        = {KSC},
+  note        = {Korean title: 톰슨 샘플링 기반의 신약 후보 물질 디자인을 위한 딥러닝 기법.}
+}
+
+@inproceedings{choi2021kdbc,
   bibtex_show = {true},
   title       = {Deep Learning Model to Generate Chemical Compounds with Drug Target Binding Affinity},
   author      = {Choi, Geonwoo and Jang, Hyosoon and Park, Chihyun},
   booktitle   = {Korea Database Conference (KDBC)},
   year        = {2021},
+  month       = {10},
   abbr        = {KDBC},
-  note        = {Korean title: 약물 표적 결합 친화력을 갖는 화합물을 생성하기 위한 딥러닝 모델. Written as an undergraduate researcher.}
+  note        = {Written as an undergraduate researcher. Korean title: 약물 표적 결합 친화력을 갖는 화합물을 생성하기 위한 딥러닝 모델.}
 }
 
-@misc{choi2024mask,
+@misc{choi2025patent,
   bibtex_show = {true},
-  title       = {Variational AutoEncoder with Mask-Guided Multi-Objective Optimization for De Novo Drug Design},
+  title       = {Multi-objective molecular generation based on MMO-VAE},
   author      = {Choi, Geonwoo and Park, Chihyun},
-  year        = {2024},
-  abbr        = {MMO-VAE},
-  code        = {https://github.com/cgw0331/MMO-VAE},
-  note        = {Korean title: 마스크 기반 다중 목적 최적화와 변분 오토인코더 기반의 신약 디자인. Venue to be confirmed.}
+  year        = {2025},
+  month       = {09},
+  abbr        = {Patent},
+  note        = {Korean domestic patent application. Inventors: Geonwoo Choi (50% contribution), Chihyun Park. Applicant: Kangwon National University Industry Cooperation Foundation.}
 }

@@ -1,6 +1,6 @@
 # social links shown on the about page (see https://github.com/george-gca/jekyll-socials)
+email: chlrjs3@kangwon.ac.kr
 github_username: cgw0331
+cv_pdf: /assets/pdf/cv.pdf
 rss_icon: true
-# email: you@example.com # uncomment and fill in to show an email icon
 # scholar_userid: # Google Scholar ID (the part after "user=" in your profile URL)
-# cv_pdf: /assets/pdf/cv.pdf
