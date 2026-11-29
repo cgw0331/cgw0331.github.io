@@ -1,10 +1,10 @@
-<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> GeonWoo Choi </title> <meta name="author" content="GeonWoo Choi"> <meta name="description" content="GeonWoo Choi, Ph.D. student at the Biomedical Data Science Lab, Kangwon National University."> <meta name="keywords" content="GeonWoo Choi, data science, AI drug discovery, molecular generation, blog"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> GeonWoo Choi </title> <meta name="author" content="GeonWoo Choi"> <meta name="description" content="GeonWoo Choi — Ph.D. student at the Biomedical Data Science Lab, Kangwon National University. Generative models aligned to physical objectives."> <meta name="keywords" content="GeonWoo Choi, 최건우, generative models, Flow Matching, multi-objective optimization, de novo drug design, antibody design, Kangwon National University"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
   :root {
     --max-content-width: 930px;
   }
 </style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%F0%9F%A7%AA&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://cgw0331.github.io/"> <script src="/assets/js/theme.js?v=78cced209cbbf17ab47b13b4e066a21c"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
     initTheme();
-  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item active"> <a class="nav-link" href="/">about <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/bs/">B.S. </a> </li> <li class="nav-item "> <a class="nav-link" href="/ms/">M.S. </a> </li> <li class="nav-item "> <a class="nav-link" href="/phd/">Ph.D. </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/projects/">projects </a> </li> <li class="nav-item "> <a class="nav-link" href="/repositories/">repositories </a> </li> <li class="nav-item "> <a class="nav-link" href="/blog/">blog </a> </li> <li class="nav-item "> <a class="nav-link" href="/ko/">한국어 </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <style>
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item active"> <a class="nav-link" href="/">about <span class="sr-only">(current)</span> </a> </li> <li class="nav-item dropdown "> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-nav-dropdown-toggle="true" aria-haspopup="true" aria-expanded="false">education </a> <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown"> <a class="dropdown-item " href="/bs/">B.S. · 2019–2023</a> <a class="dropdown-item " href="/ms/">M.S. · 2023–2025</a> <a class="dropdown-item " href="/phd/">Ph.D. · 2025–</a> </div> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/projects/">projects </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item "> <a class="nav-link" href="/blog/">blog </a> </li> <li class="nav-item "> <a class="nav-link" href="/ko/">한국어 </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <style>
   .home { --h-accent: var(--global-theme-color); --h-line: var(--global-divider-color); --h-muted: var(--global-text-color-light); }
   .home section { margin-top: 3.5rem; }
   .home h2.h-label { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--h-muted); margin: 0 0 1.1rem; }
@@ -15,7 +15,18 @@
   .home-hero .h-eyebrow { display: inline-block; font-size: 0.82rem; font-weight: 600; color: var(--h-accent); border: 1px solid var(--h-accent); border-radius: 999px; padding: 0.22rem 0.8rem; margin-bottom: 1.1rem; }
   .home-hero h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 0.9rem; text-wrap: balance; }
   .home-hero h1 span { font-weight: 300; }
-  .home-hero p.h-lead { font-size: 1.12rem; line-height: 1.7; max-width: 40rem; margin: 0 0 1.6rem; }
+  .home-hero p.h-highlight { font-size: 1.22rem; line-height: 1.6; font-weight: 600; max-width: 44rem; margin: 0 0 1rem; text-wrap: pretty; }
+  .home-hero p.h-lead { font-size: 1.02rem; line-height: 1.75; max-width: 44rem; margin: 0 0 1.6rem; color: var(--h-muted); }
+  .h-pubs { list-style: none; margin: 0; padding: 0; }
+  .h-pubs li { display: grid; grid-template-columns: 7.5rem minmax(0,1fr); gap: 1rem; padding: 0.9rem 0; border-top: 1px solid var(--h-line); }
+  .h-pubs li:last-child { border-bottom: 1px solid var(--h-line); }
+  .h-pubs .venue { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--h-accent); padding-top: 0.15rem; }
+  .h-pubs .t { font-weight: 600; line-height: 1.45; display: block; }
+  .h-pubs .m { font-size: 0.9rem; color: var(--h-muted); margin-top: 0.2rem; display: block; }
+  .h-awards { list-style: none; margin: 0; padding: 0; }
+  .h-awards li { display: flex; gap: 1rem; align-items: baseline; padding: 0.6rem 0; border-bottom: 1px solid var(--h-line); font-size: 0.97rem; }
+  .h-awards time { flex: none; width: 6rem; font-size: 0.85rem; color: var(--h-muted); font-variant-numeric: tabular-nums; }
+  @media (max-width: 576px) { .h-pubs li { grid-template-columns: 1fr; gap: 0.25rem; } .h-awards li { flex-direction: column; gap: 0.1rem; } }
   .h-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
   .h-btn { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.55rem 1.05rem; border-radius: 10px; border: 1px solid var(--h-line); font-size: 0.95rem; font-weight: 600; color: var(--global-text-color) !important; text-decoration: none !important; background: var(--global-bg-color); transition: transform 0.15s ease, border-color 0.15s ease; }
   .h-btn:hover { transform: translateY(-2px); border-color: var(--h-accent); }
@@ -41,7 +52,7 @@
   .h-empty { color: var(--h-muted); font-size: 0.97rem; margin: 0; }
   @media (max-width: 576px) { .home-hero { padding: 2rem 1.3rem; } .h-posts li { flex-direction: column; gap: 0.1rem; } }
   @media (prefers-reduced-motion: reduce) { .h-btn, .h-card { transition: none; } }
-</style> <div class="home"> <div class="home-hero"> <div class="h-eyebrow">Ph.D. student · Biomedical Data Science Lab</div> <h1>GeonWoo <span>Choi</span> </h1> <p class="h-lead">🚧 This site is under construction.</p> <div class="h-actions"> <a class="h-btn primary" href="/projects/"><i class="fa-solid fa-flask"></i> Projects</a> <a class="h-btn" href="/blog/"><i class="fa-solid fa-pen-nib"></i> Blog</a> <a class="h-btn" href="https://github.com/cgw0331" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a> <a class="h-btn" href="/ko/"><i class="fa-solid fa-language"></i> 한국어</a> </div> </div> <section> <h2 class="h-label">Research interests</h2> <div class="h-grid"> <div class="h-card"> <div class="h-icon"><i class="fa-solid fa-atom"></i></div> <h3>Molecular generation</h3> <p>Generative models for de novo drug design, and multi-objective optimization in their latent space.</p> </div> <div class="h-card"> <div class="h-icon"><i class="fa-solid fa-vial"></i></div> <h3>ADMET and toxicity</h3> <p>Predicting absorption, distribution, metabolism, excretion and toxicity of drug candidates.</p> </div> <div class="h-card"> <div class="h-icon"><i class="fa-solid fa-diagram-project"></i></div> <h3>LLMs for biomedicine</h3> <p>Retrieval-augmented generation and agents that reason over biomedical knowledge.</p> </div> </div> </section> <section> <h2 class="h-label">Education</h2> <ul class="h-timeline"> <li class="now"> <div class="h-when">2025 – present</div> <h3><a href="/phd/">Ph.D. student, Data Science</a></h3> <p>Kangwon National University · Biomedical Data Science Lab (BDS Lab)</p> </li> <li> <div class="h-when">2023 – 2025</div> <h3><a href="/ms/">M.S.</a></h3> <p>Kangwon National University · Biomedical Data Science Lab (BDS Lab)</p> </li> <li> <div class="h-when">2019 – 2023</div> <h3><a href="/bs/">B.S., Computer and Communications Engineering</a></h3> <p>Kangwon National University · GPA 4.31 / 4.5</p> </li> </ul> </section> <section> <h2 class="h-label">Selected projects</h2> <div class="h-grid"> <a class="h-card" href="/projects/fruit_box/"><span class="h-tag">fun</span><h3>Fruit Box</h3> <p>An apple-box puzzle game, and an attempt to teach a DQN agent to play it</p></a> <a class="h-card" href="/projects/mmo_vae/"><span class="h-tag">research</span><h3>MMO-VAE</h3> <p>Mask-guided multi-objective molecular optimization with a SELFIES-based variational autoencoder</p></a> </div> </section> <section> <h2 class="h-label">Latest posts</h2> <ul class="h-posts"> <li> <time datetime="2026-05-28T03:00:00+00:00">2026-05-28</time><a href="/blog/2026/mmo-vae/">MMO-VAE</a> </li> <li> <time datetime="2025-05-24T08:13:27+00:00">2025-05-24</time><a href="/blog/2025/fruit-box-macro/">사과 게임 매크로 프로그램(v0.3)</a> </li> <li> <time datetime="2025-05-06T10:09:26+00:00">2025-05-06</time><a href="/blog/2025/abnovo-review/">AbNovo 리뷰</a> </li> <li> <time datetime="2024-12-11T03:00:00+00:00">2024-12-11</time><a href="/blog/2024/masters-thesis/">석사 졸업 논문</a> </li> <li> <time datetime="2024-12-10T03:00:00+00:00">2024-12-10</time><a href="/blog/2024/steam-dataset-analysis/">Steam 데이터로 게임 태그별 성공도 분석</a> </li> </ul> </section> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 GeonWoo Choi. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
+</style> <div class="home"> <div class="home-hero"> <div class="h-eyebrow">Ph.D. student · Biomedical Data Science Lab · Kangwon National University</div> <h1>GeonWoo <span>Choi</span> </h1> <p class="h-highlight">I am first author on every paper I have written, and they are all about one problem: making a generative model satisfy several hard objectives at once, judged by an external oracle rather than by the model's own likelihood.</p> <p class="h-lead">I joined the Biomedical Data Science Lab as a second-year undergraduate in 2020 and stayed through my master's into my Ph.D., working on de novo molecule and antibody design. My most recent work, <a href="/projects/1_abflowment/">AbFlowment</a>, aligns a conditional Flow Matching model for CDR-H3 design to Rosetta ΔG and was accepted as a poster at ACM SAC 2027. I am now extending reward- and preference-based alignment from molecules to LLM agents.</p> <div class="h-actions"> <a class="h-btn primary" href="/publications/"><i class="fa-solid fa-book"></i> Publications</a> <a class="h-btn" href="/projects/"><i class="fa-solid fa-flask"></i> Projects</a> <a class="h-btn" href="/assets/pdf/cv.pdf"><i class="fa-solid fa-file-pdf"></i> CV</a> <a class="h-btn" href="https://github.com/cgw0331" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a> <a class="h-btn" href="/ko/"><i class="fa-solid fa-language"></i> 한국어</a> </div> </div> <section> <h2 class="h-label">Research</h2> <div class="h-grid"> <div class="h-card"> <div class="h-icon"><i class="fa-solid fa-compass"></i></div> <h3>Core</h3> <p>Reward- and preference-based alignment of generative models. Multi-objective optimization when the objectives conflict. Flow Matching and diffusion.</p> </div> <div class="h-card"> <div class="h-icon"><i class="fa-solid fa-diagram-project"></i></div> <h3>Extending into</h3> <p>LLM agents — retrieval-augmented generation, agent memory, tool use, multi-agent systems, and reward- and preference-based agent alignment.</p> </div> <div class="h-card"> <div class="h-icon"><i class="fa-solid fa-atom"></i></div> <h3>Applied so far</h3> <p>De novo molecule and protein design — antibody CDR-H3 generation, multi-objective molecule generation, coupling generators to external oracles.</p> </div> </div> </section> <section> <h2 class="h-label">Selected publications</h2> <ul class="h-pubs"> <li> <span class="venue">Under review</span><span><span class="t">MMO-VAE: Mask-guided Multi-objective Optimization for De Novo Drug Design</span><span class="m">BMC Bioinformatics · first author · second revision submitted</span></span> </li> <li> <span class="venue">ACM SAC 2027</span><span><span class="t">AbFlowment: Binding-Energy-Aligned Flow Matching for Antigen-Specific CDR-H3 Design</span><span class="m">Poster accepted · first author · Gwangju, Korea</span></span> </li> <li> <span class="venue">DB Research</span><span><span class="t">A deep generative model for de novo drug design based on Thompson sampling</span><span class="m">데이타베이스연구 38(3), pp. 47–61, 2022 · first author · KCI</span></span> </li> </ul> <p style="margin-top:1rem"><a href="/publications/">All publications and the patent application →</a></p> </section> <section> <h2 class="h-label">Education</h2> <ul class="h-timeline"> <li class="now"> <div class="h-when">2025.03 – present</div> <h3><a href="/phd/">Ph.D. student, Data Science</a></h3> <p>Kangwon National University · advisor Chihyun Park · GPA 4.44 / 4.5 · coursework expected to complete 2027.02</p> </li> <li> <div class="h-when">2023.03 – 2025.02</div> <h3><a href="/ms/">M.S., Bigdata Medical Convergence</a></h3> <p>Kangwon National University · AI Software · GPA 4.25 / 4.5</p> </li> <li> <div class="h-when">2020.08 – present</div> <h3>Biomedical Data Science Lab</h3> <p>Joined as an undergraduate researcher and stayed through the master's and doctoral programmes</p> </li> <li> <div class="h-when">2019.03 – 2023.02</div> <h3><a href="/bs/">B.S., Computer and Communications Engineering</a></h3> <p>Kangwon National University · GPA 4.31 / 4.5 · ranked 4th of 118</p> </li> </ul> </section> <section> <h2 class="h-label">Awards</h2> <ul class="h-awards"> <li> <time>2026.09</time><span>Future Research Award (미래연구상), 2026 K-DATA SCIENCE Conference</span> </li> <li> <time>2025.09</time><span>Creative Research Award (창의연구상), 2025 K-DATA SCIENCE Conference, Daegu</span> </li> <li> <time>2024 fall</time><span>Glocal Research Activity Scholarship, Dept. of Computer Engineering, Kangwon National University</span> </li> <li> <time>2022</time><span>Outstanding Outcome, industry-academia project programme, KNU SW-Oriented University Programme</span> </li> </ul> </section> <section> <h2 class="h-label">Selected projects</h2> <div class="h-grid"> <a class="h-card" href="/projects/1_abflowment/"><span class="h-tag">research</span><h3>AbFlowment</h3> <p>Flow Matching for antigen-specific CDR-H3 design, aligned to Rosetta binding energy</p></a> <a class="h-card" href="/projects/3_admet_rag/"><span class="h-tag">applied</span><h3>ADMET-RAG</h3> <p>Multi-agent RAG pipeline that curates ADMET data out of the literature</p></a> <a class="h-card" href="/projects/2_mmo_vae/"><span class="h-tag">research</span><h3>MMO-VAE</h3> <p>Mask-guided multi-objective optimization over a SELFIES VAE latent space</p></a> <a class="h-card" href="/projects/4_colorectal_ct/"><span class="h-tag">applied</span><h3>Muscle CT radiomics for colorectal cancer survival</h3> <p>Which muscle features actually predict overall survival, and which do not</p></a> </div> </section> <section> <h2 class="h-label">Latest posts</h2> <ul class="h-posts"> <li> <time datetime="2026-05-28T03:00:00+00:00">2026-05-28</time><a href="/blog/2026/mmo-vae/">MMO-VAE</a> </li> <li> <time datetime="2025-05-24T08:13:27+00:00">2025-05-24</time><a href="/blog/2025/fruit-box-macro/">사과 게임 매크로 프로그램(v0.3)</a> </li> <li> <time datetime="2025-05-06T10:09:26+00:00">2025-05-06</time><a href="/blog/2025/abnovo-review/">AbNovo 리뷰</a> </li> <li> <time datetime="2024-12-11T03:00:00+00:00">2024-12-11</time><a href="/blog/2024/masters-thesis/">석사 졸업 논문</a> </li> <li> <time datetime="2024-12-10T03:00:00+00:00">2024-12-10</time><a href="/blog/2024/steam-dataset-analysis/">Steam 데이터로 게임 태그별 성공도 분석</a> </li> </ul> </section> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 GeonWoo Choi. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
@@ -59,28 +70,28 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-b-s",
-          title: "B.S.",
-          description: "2019 – 2023 · Computer and Communications Engineering, Kangwon National University",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/bs/";
-          },
-        },{id: "nav-m-s",
-          title: "M.S.",
-          description: "2023 – 2025 · Biomedical Data Science Lab, Kangwon National University",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ms/";
-          },
-        },{id: "nav-ph-d",
-          title: "Ph.D.",
-          description: "2025 – present · Biomedical Data Science Lab, Kangwon National University",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/phd/";
-          },
-        },{id: "nav-publications",
+  },{id: "dropdown-b-s-2019-2023",
+              title: "B.S. · 2019–2023",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/bs/";
+              },
+            },{id: "dropdown-m-s-2023-2025",
+              title: "M.S. · 2023–2025",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/ms/";
+              },
+            },{id: "dropdown-ph-d-2025",
+              title: "Ph.D. · 2025–",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/phd/";
+              },
+            },{id: "nav-publications",
           title: "publications",
           description: "Publications in reversed chronological order.",
           section: "Navigation",
@@ -89,17 +100,17 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "Research projects and things I build for fun.",
+          description: "What I have built, with what I was responsible for in each.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "nav-repositories",
-          title: "repositories",
-          description: "Code I have published on GitHub.",
+        },{id: "nav-cv",
+          title: "CV",
+          description: "Funded projects, teaching and technical skills. The full CV is a PDF.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/repositories/";
+            window.location.href = "/cv/";
           },
         },{id: "nav-blog",
           title: "blog",
@@ -110,7 +121,7 @@ ninja.data = [{
           },
         },{id: "nav-한국어",
           title: "한국어",
-          description: "강원대학교 의생명과학연구실(BDS Lab) 박사과정.",
+          description: "최건우 — 강원대학교 의생명데이터과학 연구실 박사과정. 외부 oracle에 정렬된 생성모델 연구.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/ko/";
@@ -324,22 +335,66 @@ ninja.data = [{
             window.location.href = "/blog/2019/java-bouncing-ball/";
           
         },
-      },{id: "projects-fruit-box",
-          title: 'Fruit Box',
-          description: "An apple-box puzzle game, and an attempt to teach a DQN agent to play it",
+      },{id: "projects-abflowment",
+          title: 'AbFlowment',
+          description: "Flow Matching for antigen-specific CDR-H3 design, aligned to Rosetta binding energy",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/fruit_box/";
+              window.location.href = "/projects/1_abflowment/";
             },},{id: "projects-mmo-vae",
           title: 'MMO-VAE',
-          description: "Mask-guided multi-objective molecular optimization with a SELFIES-based variational autoencoder",
+          description: "Mask-guided multi-objective optimization over a SELFIES VAE latent space",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/mmo_vae/";
+              window.location.href = "/projects/2_mmo_vae/";
+            },},{id: "projects-admet-rag",
+          title: 'ADMET-RAG',
+          description: "Multi-agent RAG pipeline that curates ADMET data out of the literature",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3_admet_rag/";
+            },},{id: "projects-muscle-ct-radiomics-for-colorectal-cancer-survival",
+          title: 'Muscle CT radiomics for colorectal cancer survival',
+          description: "Which muscle features actually predict overall survival, and which do not",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_colorectal_ct/";
+            },},{id: "projects-combining-generative-experts",
+          title: 'Combining generative experts',
+          description: "When does averaging several property experts actually help?",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/5_expert_combination/";
+            },},{id: "projects-chemical-latent-space-for-property-targeted-molecules",
+          title: 'Chemical latent space for property-targeted molecules',
+          description: "Industry-academia project with UBLBio, as the student lead",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_chemical_latent_space/";
+            },},{id: "projects-thompson-sampling-vae",
+          title: 'Thompson sampling VAE',
+          description: "My first journal paper, written as an undergraduate",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/7_thompson_vae/";
+            },},{id: "projects-fruit-box-bot",
+          title: 'Fruit Box bot',
+          description: "A side project — reading a puzzle game off the screen and playing it",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/8_fruit_box/";
             },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%63%68%6C%72%6A%73%33@%6B%61%6E%67%77%6F%6E.%61%63.%6B%72", "_blank");
+        },
+      },{
         id: 'social-github',
         title: 'GitHub',
         section: 'Socials',
         handler: () => {
           window.open("https://github.com/cgw0331", "_blank");
+        },
+      },{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/pdf/cv.pdf", "_blank");
         },
       },{
         id: 'social-rss',
