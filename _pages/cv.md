@@ -2,7 +2,7 @@
 layout: page
 title: CV
 permalink: /cv/
-description: Funded projects, teaching and technical skills. The full CV is a PDF.
+description: Funded research projects and technical skills. The full CV is a PDF.
 nav: true
 nav_order: 4
 ---
@@ -26,22 +26,6 @@ I wrote the core-technology research design document and the implementation repo
 **Chemical latent space for generating compounds with desired properties** · 2022.04 – 2022.11
 KNU SW-Oriented University Programme, industry-academia project with UBLBio · **student lead**
 Selected as an outstanding outcome of the 2022 programme. [Details]({{ '/projects/6_chemical_latent_space/' | relative_url }}).
-
-## Teaching
-
-**Invited lectures**
-
-- *Generative AI models and AI methods for antibody generation* — staff training, Chuncheon Bioindustry Foundation, 2026.09.18. Sole lecturer, 62 slides.
-- Generative AI session, AI Health-Tech practical skills OJT, Smart Green Industrial Complex, 2025.09.
-
-**Teaching assistant**
-
-- Data Utilization Programming (Data Security and Utilization) — 2026 spring and summer terms, TA scholarship
-- Understanding and Using Python — 2022 spring, 2022 fall, 2023 spring (grading and lab support)
-
-**Mentoring**
-
-- Graduate–undergraduate mentor, College of IT mentoring programme, Kangwon National University, 2025.11
 
 ## Technical skills
 
