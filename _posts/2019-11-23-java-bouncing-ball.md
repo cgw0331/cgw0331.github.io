@@ -5,6 +5,7 @@ date: 2019-11-23 12:00:00+0900
 description: 1학년 2학기 자바프로그래밍2에서 Swing과 Timer로 만든 공 튀기기 애니메이션.
 tags: bs
 categories: dev
+published: false # 🚧 draft: not built, not on the live site
 ---
 
 🚧 초안입니다. 정리 중이에요.

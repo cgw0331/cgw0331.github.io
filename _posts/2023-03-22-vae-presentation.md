@@ -5,6 +5,7 @@ date: 2023-03-22 12:00:00+0900
 description: 석사 1학기에 VAE를 처음부터 다시 정리하며 만든 발표자료.
 tags: ms
 categories: research
+published: false # 🚧 draft: not built, not on the live site
 ---
 
 🚧 초안입니다. 정리 중이에요.

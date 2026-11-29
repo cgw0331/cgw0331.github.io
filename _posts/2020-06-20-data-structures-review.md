@@ -5,6 +5,7 @@ date: 2020-06-20 12:00:00+0900
 description: 2학년 1학기 자료구조 수업을 주차별로 되짚어본 정리.
 tags: bs
 categories: dev
+published: false # 🚧 draft: not built, not on the live site
 ---
 
 🚧 초안입니다. 각 항목을 하나씩 채울 예정이에요.

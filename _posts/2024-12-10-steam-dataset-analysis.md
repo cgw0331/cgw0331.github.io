@@ -5,6 +5,7 @@ date: 2024-12-10 12:00:00+0900
 description: 데이터프로그래밍 수업 기말과제. Steam 플랫폼 데이터셋으로 태그별 정규화된 성공도를 봤습니다.
 tags: ms
 categories: dev
+published: false # 🚧 draft: not built, not on the live site
 ---
 
 🚧 초안입니다. 정리 중이에요.
