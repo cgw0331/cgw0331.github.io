@@ -4,7 +4,7 @@ title: 한국어
 permalink: /ko/
 nav: true
 nav_order: 8
-description: 최건우 — 강원대학교 DAMI 연구실 박사과정. 외부 oracle에 정렬된 생성모델 연구.
+description: 최건우 — 강원대학교 DAMI 연구실 박사과정. LLM과 머신러닝 최적화에 관심이 있습니다.
 ---
 
 {% include home_style.liquid %}
@@ -14,7 +14,7 @@ description: 최건우 — 강원대학교 DAMI 연구실 박사과정. 외부 o
 <div class="h-eyebrow">박사과정 · DAMI 연구실 · 강원대학교</div>
 <h1>최건우 <span>GeonWoo Choi</span></h1>
 <p class="h-highlight">LLM과 머신러닝 최적화(ML Optimization)에 관심이 있습니다.</p>
-<p class="h-lead">2020년 학부 2학년 때 의생명데이터과학 연구실에 학부연구생으로 들어가 석사를 거쳐 박사과정까지 분자와 항체의 de novo 설계를 연구해 왔고, 지금은 <a href="https://kyeongpil.com/" target="_blank" rel="noopener">DAMI 연구실</a>에서 강경필 교수님의 지도를 받고 있습니다. 가장 최근 연구인 <a href="{{ '/projects/1_abflowment/' | relative_url }}">AbFlowment</a>은 CDR-H3 설계용 조건부 Flow Matching 모델을 Rosetta ΔG에 정렬한 것으로 ACM SAC 2027에 포스터로 채택되었습니다. 지금은 보상·선호 기반 정렬을 분자에서 LLM 에이전트로 확장하고 있습니다.</p>
+<p class="h-lead">강원대학교 <a href="https://kyeongpil.com/" target="_blank" rel="noopener">DAMI 연구실</a> 박사과정 최건우입니다. 강경필 교수님의 지도를 받고 있으며, 이전에는 생성모델을 이용한 분자·항체 설계를 연구했습니다.</p>
 <div class="h-actions">
 <a class="h-btn primary" href="{{ '/publications/' | relative_url }}"><i class="fa-solid fa-book"></i> 논문</a>
 <a class="h-btn" href="{{ '/projects/' | relative_url }}"><i class="fa-solid fa-flask"></i> 프로젝트</a>
