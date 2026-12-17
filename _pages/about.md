@@ -11,7 +11,7 @@ description: GeonWoo Choi — Ph.D. student at the DAMI Lab, Kangwon National Un
 <div class="home-hero">
 <div class="h-eyebrow">Ph.D. student · DAMI Lab · Kangwon National University</div>
 <h1>GeonWoo <span>Choi</span></h1>
-<p class="h-highlight">I am first author on every paper I have written, and they are all about one problem: making a generative model satisfy several hard objectives at once, judged by an external oracle rather than by the model's own likelihood.</p>
+<p class="h-highlight">I am interested in LLMs and machine learning optimization.</p>
 <p class="h-lead">I joined the Biomedical Data Science Lab as a second-year undergraduate in 2020 and stayed through my master's into my Ph.D., working on de novo molecule and antibody design. I am now in the <a href="https://kyeongpil.com/" target="_blank" rel="noopener">DAMI Lab</a>, advised by Kyeongpil Kang. My most recent work, <a href="{{ '/projects/1_abflowment/' | relative_url }}">AbFlowment</a>, aligns a conditional Flow Matching model for CDR-H3 design to Rosetta ΔG and was accepted as a poster at ACM SAC 2027. I am now extending reward- and preference-based alignment from molecules to LLM agents.</p>
 <div class="h-actions">
 <a class="h-btn primary" href="{{ '/publications/' | relative_url }}"><i class="fa-solid fa-book"></i> Publications</a>
