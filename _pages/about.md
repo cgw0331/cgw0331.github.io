@@ -16,7 +16,6 @@ description: GeonWoo Choi — Ph.D. student at the Biomedical Data Science Lab, 
 <div class="h-actions">
 <a class="h-btn primary" href="{{ '/publications/' | relative_url }}"><i class="fa-solid fa-book"></i> Publications</a>
 <a class="h-btn" href="{{ '/projects/' | relative_url }}"><i class="fa-solid fa-flask"></i> Projects</a>
-<a class="h-btn" href="{{ '/assets/pdf/cv.pdf' | relative_url }}"><i class="fa-solid fa-file-pdf"></i> CV</a>
 <a class="h-btn" href="https://github.com/cgw0331" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
 <a class="h-btn" href="{{ '/ko/' | relative_url }}"><i class="fa-solid fa-language"></i> 한국어</a>
 </div>
