@@ -45,7 +45,7 @@ description: 최건우 — 강원대학교 의생명데이터과학 연구실 �
 <section>
 <h2 class="h-label">학력</h2>
 <ul class="h-timeline">
-<li class="now"><div class="h-when">2025.03 – 현재</div><h3><a href="{{ '/phd/' | relative_url }}">데이터사이언스학과 박사과정</a></h3><p>강원대학교 일반대학원 · 지도교수 박치현 · 평점 4.44 / 4.5 · 2027.02 수료 예정</p></li>
+<li class="now"><div class="h-when">2025.03 – 현재</div><h3><a href="{{ '/phd/' | relative_url }}">데이터사이언스학과 박사과정</a></h3><p>강원대학교 일반대학원 · 지도교수 강경필 · 평점 4.44 / 4.5 · 2027.02 수료 예정</p></li>
 <li><div class="h-when">2023.03 – 2025.02</div><h3><a href="{{ '/ms/' | relative_url }}">빅데이터메디컬융합학과 이학석사</a></h3><p>강원대학교 일반대학원 · 전공 AI소프트웨어 · 평점 4.25 / 4.5</p></li>
 <li><div class="h-when">2020.08 – 현재</div><h3>의생명데이터과학 연구실</h3><p>학부연구생으로 입실해 석사·박사 과정까지 연속 수행</p></li>
 <li><div class="h-when">2019.03 – 2023.02</div><h3><a href="{{ '/bs/' | relative_url }}">컴퓨터정보통신공학전공 공학사</a></h3><p>강원대학교 IT대학 컴퓨터학부 · 평점 4.31 / 4.5 · 졸업 석차 4 / 118</p></li>

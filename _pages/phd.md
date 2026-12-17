@@ -9,7 +9,7 @@ nav_order: 3
 
 {% include sub_style.liquid %}
 
-- **Programme**: Ph.D., Department of Data Science, Kangwon National University · advisor Chihyun Park · GPA 4.44 / 4.5 · coursework expected to complete 2027.02
+- **Programme**: Ph.D., Department of Data Science, Kangwon National University · GPA 4.44 / 4.5 · coursework expected to complete 2027.02
 - **Lab**: Biomedical Data Science Lab, where I have been since 2020
 
 ## Current work
