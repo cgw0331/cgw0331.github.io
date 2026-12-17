@@ -8,7 +8,7 @@ nav: false
 
 {% include bs_tabs.liquid active="lab" %}
 
-I joined the **Biomedical Data Science Lab (BDS Lab)** in August 2020, during the summer break of my second year, and have been there ever since — through the master's and into the Ph.D. Everything below happened while I was still an undergraduate.
+I joined the **Biomedical Data Science Lab (BDS Lab)** in August 2020, during the summer break of my second year, and stayed through the master's and into the Ph.D. Everything below happened while I was still an undergraduate.
 
 ## Timeline
 

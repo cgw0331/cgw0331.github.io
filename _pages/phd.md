@@ -9,8 +9,8 @@ nav_order: 3
 
 {% include sub_style.liquid %}
 
-- **Programme**: Ph.D., Department of Data Science, Kangwon National University · GPA 4.44 / 4.5 · coursework expected to complete 2027.02
-- **Lab**: Biomedical Data Science Lab, where I have been since 2020
+- **Programme**: Ph.D., Department of Data Science, Kangwon National University · advisor Kyeongpil Kang · GPA 4.44 / 4.5 · coursework expected to complete 2027.02
+- **Lab**: [DAMI Lab](https://kyeongpil.com/) (Data Analytics & Machine Intelligence); previously the Biomedical Data Science Lab, which I joined in 2020
 
 ## Current work
 

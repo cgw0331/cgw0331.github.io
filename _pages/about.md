@@ -2,17 +2,17 @@
 layout: default
 title: about
 permalink: /
-description: GeonWoo Choi — Ph.D. student at the Biomedical Data Science Lab, Kangwon National University. Generative models aligned to physical objectives.
+description: GeonWoo Choi — Ph.D. student at the DAMI Lab, Kangwon National University. Generative models aligned to physical objectives.
 ---
 
 {% include home_style.liquid %}
 
 <div class="home">
 <div class="home-hero">
-<div class="h-eyebrow">Ph.D. student · Biomedical Data Science Lab · Kangwon National University</div>
+<div class="h-eyebrow">Ph.D. student · DAMI Lab · Kangwon National University</div>
 <h1>GeonWoo <span>Choi</span></h1>
 <p class="h-highlight">I am first author on every paper I have written, and they are all about one problem: making a generative model satisfy several hard objectives at once, judged by an external oracle rather than by the model's own likelihood.</p>
-<p class="h-lead">I joined the Biomedical Data Science Lab as a second-year undergraduate in 2020 and stayed through my master's into my Ph.D., working on de novo molecule and antibody design. My most recent work, <a href="{{ '/projects/1_abflowment/' | relative_url }}">AbFlowment</a>, aligns a conditional Flow Matching model for CDR-H3 design to Rosetta ΔG and was accepted as a poster at ACM SAC 2027. I am now extending reward- and preference-based alignment from molecules to LLM agents.</p>
+<p class="h-lead">I joined the Biomedical Data Science Lab as a second-year undergraduate in 2020 and stayed through my master's into my Ph.D., working on de novo molecule and antibody design. I am now in the <a href="https://kyeongpil.com/" target="_blank" rel="noopener">DAMI Lab</a>, advised by Kyeongpil Kang. My most recent work, <a href="{{ '/projects/1_abflowment/' | relative_url }}">AbFlowment</a>, aligns a conditional Flow Matching model for CDR-H3 design to Rosetta ΔG and was accepted as a poster at ACM SAC 2027. I am now extending reward- and preference-based alignment from molecules to LLM agents.</p>
 <div class="h-actions">
 <a class="h-btn primary" href="{{ '/publications/' | relative_url }}"><i class="fa-solid fa-book"></i> Publications</a>
 <a class="h-btn" href="{{ '/projects/' | relative_url }}"><i class="fa-solid fa-flask"></i> Projects</a>
@@ -43,9 +43,10 @@ description: GeonWoo Choi — Ph.D. student at the Biomedical Data Science Lab, 
 <section>
 <h2 class="h-label">Education</h2>
 <ul class="h-timeline">
-<li class="now"><div class="h-when">2025.03 – present</div><h3><a href="{{ '/phd/' | relative_url }}">Ph.D. student, Data Science</a></h3><p>Kangwon National University · GPA 4.44 / 4.5 · coursework expected to complete 2027.02</p></li>
+<li class="now"><div class="h-when">2025.03 – present</div><h3><a href="{{ '/phd/' | relative_url }}">Ph.D. student, Data Science</a></h3><p>Kangwon National University · advisor Kyeongpil Kang · GPA 4.44 / 4.5 · coursework expected to complete 2027.02</p></li>
 <li><div class="h-when">2023.03 – 2025.02</div><h3><a href="{{ '/ms/' | relative_url }}">M.S., Bigdata Medical Convergence</a></h3><p>Kangwon National University · AI Software · GPA 4.25 / 4.5</p></li>
-<li><div class="h-when">2020.08 – present</div><h3>Biomedical Data Science Lab</h3><p>Joined as an undergraduate researcher and stayed through the master's and doctoral programmes</p></li>
+<li class="now"><div class="h-when">Present</div><h3><a href="https://kyeongpil.com/" target="_blank" rel="noopener">DAMI Lab</a></h3><p>Data Analytics &amp; Machine Intelligence Lab, Kangwon National University · advisor Kyeongpil Kang</p></li>
+<li><div class="h-when">From 2020.08</div><h3>Biomedical Data Science Lab</h3><p>Joined as an undergraduate researcher and stayed through the master's and into the Ph.D.</p></li>
 <li><div class="h-when">2019.03 – 2023.02</div><h3><a href="{{ '/bs/' | relative_url }}">B.S., Computer and Communications Engineering</a></h3><p>Kangwon National University · GPA 4.31 / 4.5 · ranked 4th of 118</p></li>
 </ul>
 </section>
