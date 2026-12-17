@@ -2,7 +2,7 @@
 layout: page
 title: Fruit Box bot
 description: A side project — reading a puzzle game off the screen and playing it
-importance: 1
+importance: 2
 category: fun
 github: https://github.com/cgw0331/Fruit_Box_
 ---
